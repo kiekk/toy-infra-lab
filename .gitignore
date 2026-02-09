@@ -1,0 +1,26 @@
+# Java
+*.class
+*.jar
+*.war
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker/data/
+
+# k6 output
+load-test/*.json
+load-test/*.csv
